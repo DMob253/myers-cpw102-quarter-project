@@ -1,14 +1,46 @@
-from vehicle_makes import get_makes_and_models
+# UFix! - Car Maintenance Program
+# Helping users determine when their next vehicle service is due.
 
+import sqlite3
 
-def main():
-    makes_and_models = get_makes_and_models()
+# Maintenance intervals in miles for GM models between 1990-2026 (More to come)
+maintenance_items = {
+        "Engine Oil and Filter": 7500,
+    "Tire Rotation": 7500,
+    "General Vehicle Inspection": 7500,
+    "Brake System Inspection": 7500,
+    "Steering and Suspension Inspection": 7500,
+    "Fluid Level Inspection": 7500,
+    "Cabin Air Filter": 22500,
+    "Engine Air Filter": 45000,
+    "Transmission Fluid - Severe Use": 45000,
+    "Transfer Case Fluid - Severe Use": 45000,
+    "Fuel System Inspection": 45000,
+    "Spark Plugs": 97500,
+    "Ignition Wire Inspection": 97500,
+    "Engine Coolant": 150000,
+    "Accessory Drive Belt Inspection": 150000
+}
 
-    make = input("Enter vehicle make: ")
+# Ask user for vehicle information
+def get_vehicle():
 
-    if make in makes_and_models:
-        print(makes_and_models[make])
-    else:
-        print("Vehicle make not found.")
+    print("Welcome to UFix!")
 
-main()
+    year = input("Enter your vehicle year: ")
+    make = input("Enter your vehicle make: ")
+    model = input("Enter your vehicle model: ")
+
+    while True:
+        try:
+            mileage = int(input("Enter your current mileage: "))
+
+            if mileage >= 0:
+                break
+            else:
+                print("Mileage cannot be negative.")
+
+        except ValueError:
+            print("Please enter mileage as a number.")
+
+    return year, make, model, mileage
