@@ -3,7 +3,7 @@
 
 import sqlite3
 
-# Maintenance intervals in miles for GM models between 1990-2026 (More to come)
+# Maintenance intervals in miles for GM models between 1990-2026 (More to come!)
 maintenance_items = {
         "Engine Oil and Filter": 7500,
     "Tire Rotation": 7500,
@@ -44,3 +44,15 @@ def get_vehicle():
             print("Please enter mileage as a number.")
 
     return year, make, model, mileage
+
+
+# Display the user's vehicle information
+def show_vehicle(year, make, model, mileage):
+
+    print("\nYour Vehicle")
+    print(f"Year: {year}")
+    print(f"Make: {make}")
+    print(f"Model: {model}")
+    print(f"Current Mileage: {mileage:,}")
+
+# Calculate the next service interval for each maintenance item
