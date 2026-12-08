@@ -18,14 +18,16 @@ GitHub - DMob253
 ## Environment setup
 
 List the Python version and the commands to create and activate a virtual environment.
+- Python Version: Python 3.12.x
+- Create Virtual Environment: python -m venv .venv
+- Activate Virtual Environment (Windows): .venv\Scripts\Activate.ps1
 
 ## Dependencies
 
 Explain how to install any packages your project needs.
 pip install [package name]
 
-In the terminal window, type 'pip install [package name]'
-for example: pip install sqlalchemy
+- Install Package: pip install sqlalchemy
 
 ## Running the project
 
