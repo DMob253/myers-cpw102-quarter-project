@@ -1,7 +1,8 @@
 # UFix! - Car Maintenance Program
 # Helping users determine when their next vehicle service is due.
 
-import sqlite3
+from sqlalchemy import create_engine, String
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, Session
 
 # Maintenance intervals in miles for GM models between 1990-2026 (More to come!)
 maintenance_items = {
@@ -25,9 +26,9 @@ maintenance_items = {
 # Ask user for vehicle information
 def get_vehicle():
 
-    print("Welcome to UFix!")
+    print("\n===== Welcome to UFix! =====")
 
-    year = input("Enter your vehicle year: ")
+    year = input("\nEnter your vehicle year: ")
     make = input("Enter your vehicle make: ")
     model = input("Enter your vehicle model: ")
 
@@ -49,7 +50,7 @@ def get_vehicle():
 # Display the user's vehicle information
 def show_vehicle(year, make, model, mileage):
 
-    print("\nYour Vehicle")
+    print("\nYour Vehicle:")
     print(f"Year: {year}")
     print(f"Make: {make}")
     print(f"Model: {model}")
@@ -58,7 +59,7 @@ def show_vehicle(year, make, model, mileage):
 # Calculate the next service interval for each maintenance item (By far the trickiest block I had to write)
 def check_maintenance(mileage):
 
-    print("\nUpcoming Maintenance")
+    print("\n===== Upcoming Maintenance =====")
 # seperate the service from the interval in my dictionary by using .items()
     for service, interval in maintenance_items.items():
 
@@ -69,7 +70,7 @@ def check_maintenance(mileage):
         miles_left = next_service - mileage
 
         print(
-            f"{service}: Due at {next_service:,} miles "
+            f"\n{service}: Due at {next_service:,} miles "
             f"({miles_left:,} miles remaining) " )
             
 
@@ -81,7 +82,7 @@ def main():
 
     check_maintenance(mileage)
 
-    print("Thanks for using UFix!")
+    print("\n===== Thanks for using UFix! =====")
 
 # Call functions created under main
 main()

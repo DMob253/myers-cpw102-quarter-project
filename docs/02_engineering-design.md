@@ -24,6 +24,7 @@ A friend should be able to read this section and, at a glance, understand how th
 - flowchart of logic for critical flows
 - mockups of any program-driven user interfaces, if applicable]
 
+
 ## Technical Details
 
 

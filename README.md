@@ -25,7 +25,7 @@ Explain how to install any packages your project needs.
 pip install [package name]
 
 In the terminal window, type 'pip install [package name]'
-for example: pip install vehicle-makes
+for example: pip install sqlalchemy
 
 ## Running the project
 
@@ -38,3 +38,4 @@ python carmaintenance.py
 Give the command to run the unit tests.
 
 python -m unittest
+
