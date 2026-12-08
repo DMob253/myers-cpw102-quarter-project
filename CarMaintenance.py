@@ -55,4 +55,33 @@ def show_vehicle(year, make, model, mileage):
     print(f"Model: {model}")
     print(f"Current Mileage: {mileage:,}")
 
-# Calculate the next service interval for each maintenance item
+# Calculate the next service interval for each maintenance item (By far the trickiest block I had to write)
+def check_maintenance(mileage):
+
+    print("\nUpcoming Maintenance")
+# seperate the service from the interval in my dictionary by using .items()
+    for service, interval in maintenance_items.items():
+
+        # Calculate the next interval after current mileage (rounding down)
+        next_service = ((mileage // interval) + 1) * interval
+
+        # Calculate mileage left by subtracting mileage from next service
+        miles_left = next_service - mileage
+
+        print(
+            f"{service}: Due at {next_service:,} miles "
+            f"({miles_left:,} miles remaining) " )
+            
+
+def main():
+
+    year, make, model, mileage = get_vehicle()
+
+    show_vehicle(year, make, model, mileage)
+
+    check_maintenance(mileage)
+
+    print("Thanks for using UFix!")
+
+# Call functions created under main
+main()

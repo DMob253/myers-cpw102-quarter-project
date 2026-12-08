@@ -27,4 +27,6 @@
 # and the compare the miles to give the accurate 'mileage left' output.
 # program output is ugly and hard to look at 
 
+# Need to modify text with bold, underline, or different font sizes so that the output is easier to read
+
 
