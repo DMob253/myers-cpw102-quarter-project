@@ -1,0 +1,32 @@
+# Libraries Used
+
+# !!!THIS LIST OF SERVICE MILEAGE IS FOR GM 1990-2026 !!!
+
+# Engine Oil and Filter 7500
+# Tire Rotation 7500
+# General Vehicle Inspection 7500
+# Brake System Inspection 7500
+# Steering and Suspension Inspection 7500
+# Fluid Level Inspection 7500
+# Cabin Air Filter 22500
+# Engine Air Filter 45000
+# Transmission Fluid - Severe Use 45000
+# Transfer Case Fluid - Severe Use 45000
+# Fuel System Inspection 45000
+# Spark Plugs 97500
+# Ignition Wire Inspection 97500
+# Engine Coolant 150000
+# Accessory Drive Belt Inspection 150000 
+
+# One issue with the program right now is
+# that the milleage left until the next service
+# is based on the assumption that every service has been done incrementally before at the correct service interval.
+
+# Need to add a 'mileage at last service' request or store data from their last entry
+# (would probably need a unique user id eventually to differentiate data of users with the same vehicle),
+# and the compare the miles to give the accurate 'mileage left' output.
+# program output is ugly and hard to look at 
+
+# Need to modify text with bold, underline, or different font sizes so that the output is easier to read
+
+
