@@ -27,7 +27,10 @@ List the Python version and the commands to create and activate a virtual enviro
 Explain how to install any packages your project needs.
 pip install [package name]
 
-- Install Package: pip install sqlalchemy
+- Install Package: 
+- pip install sqlite_bro
+- pip install --upgrade sqlite_bro
+- sqlite viewer extension (qwtel.sqlite-viewer)
 
 ## Running the project
 

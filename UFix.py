@@ -1,8 +1,29 @@
 # UFix! - Car Maintenance Program
 # Helping users determine when their next vehicle service is due.
 
-from sqlalchemy import create_engine, String
-from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, Session
+import sqlite3
+
+con = sqlite3.connect("UFix.db")
+cur = con.cursor()
+
+cur.execute("""
+    CREATE TABLE IF NOT EXISTS Vehicles (
+        ID INTEGER,
+        YEAR INTEGER,
+        MAKE TEXT,
+        MODEL TEXT,
+        MILEAGE INTEGER
+    )
+""")
+# cur.execute("""
+#     INSERT INTO Vehicles IF NOT EXISTS (user_id, year, make, model, mileage)
+#     VALUES (?, ?, ?, ?, ?)
+# """, (1, 2005, "GMC", "Denali", 253000))
+con.commit()
+con.close()
+#sqlite_master
+
+# *** SQL integration not fully supported, yet! ***
 
 # Maintenance intervals in miles for GM models between 1990-2026 (More to come!)
 maintenance_items = {
