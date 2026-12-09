@@ -33,7 +33,7 @@ pip install [package name]
 
 Give the command to start the program and one example of how to use it.
 
-python carmaintenance.py
+python UFix.py
 
 ## Running the tests
 
