@@ -6,7 +6,7 @@ Car Maintencance aka 'UFix!'
 
 Describe what your project does and who it helps.
 
-This program will tell the user, based on their car's mileage, what to expect when it comes to maintenance. This is helpful for anyone who is independant and wants to fix their own vehicles, or at least want to learn.
+This program will tell the user, based on their car's mileage, what to expect when it comes to maintenance. This is helpful for anyone who is independant and wants to fix their own vehicle at the right maintenance interval.
 
 ## Author
 
