@@ -1,4 +1,9 @@
 # Libraries Used
+# sqlalchemy
+# List the Python version and the commands to create and activate a virtual environment.
+# - Python Version: Python 3.12.x
+# - Create Virtual Environment: python -m venv .venv
+# - Activate Virtual Environment (Windows): .venv\Scripts\Activate.ps1
 
 # !!!THIS LIST OF SERVICE MILEAGE IS FOR GM 1990-2026 !!!
 
